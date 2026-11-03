@@ -11,7 +11,7 @@ CHARTJS = open("data/vendor/chart.umd.js", encoding="utf-8").read()
 D = json.load(open("data/rozpocet_ostopovice.json", encoding="utf-8"))
 
 # --- detail paragraf × položka z otevřených dat MONITORu (build_fin.py, build_fin2026.py) ---
-# Konsolidace jako souhrny MONITORu: bez převodů mezi vlastními účty obce (příjmy pol. 4134,
+# Konsolidace jako souhrny MONITORu: bez převodů mezi vlastními účty obce (příjmy pol. 4134/4138/4139,
 # výdaje § 6330) — součty pak sedí na korunu s API (ověřeno 2013–2025).
 import csv
 
@@ -29,7 +29,7 @@ for fn in ("data/ostopovice_finm201_2013_2025.csv", "data/ostopovice_fin_2026.cs
     except FileNotFoundError:
         continue
     for r in csv.DictReader(f, delimiter=";"):
-        if r["polozka"] == "4134" or (r["druh"] == "Výdaje" and r["paragraf"] == "6330"):
+        if r["polozka"] in ("4134", "4138", "4139") or (r["druh"] == "Výdaje" and r["paragraf"] == "6330"):
             continue
         if r.get("obdobi"):
             _ytd_month = int(r["obdobi"])

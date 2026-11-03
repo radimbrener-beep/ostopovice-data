@@ -75,13 +75,13 @@ def main():
         druhy(a["rok"], f'{a["rok"]}-{str(a["obdobi"])[-2:]}', a)
 
     # plný detail paragraf × položka z otevřených dat (build_fin.py, build_fin2026.py); server ho
-    # upřednostní před souhrny. Bez převodů mezi vlastními účty (příjmy 4134, výdaje § 6330),
+    # upřednostní před souhrny. Bez převodů mezi vlastními účty (příjmy 4134/4138/4139, výdaje § 6330),
     # jak to dělají souhrny MONITORu — součty pak sedí s API.
     for fn in ("data/ostopovice_finm201_2013_2025.csv", "data/ostopovice_fin_2026.csv"):
         if not os.path.exists(fn):
             continue
         for r in csv.DictReader(open(fn, encoding="utf-8-sig"), delimiter=";"):
-            if r["polozka"] == "4134" or (r["druh"] == "Výdaje" and r["paragraf"] == "6330"):
+            if r["polozka"] in ("4134", "4138", "4139") or (r["druh"] == "Výdaje" and r["paragraf"] == "6330"):
                 continue
             ob = r.get("obdobi") or "12"
             ex.rozpocet(rok=int(r["rok"]), obdobi=f'{r["rok"]}-{int(ob):02d}', granularita="polozka",

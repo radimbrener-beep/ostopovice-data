@@ -40,7 +40,7 @@ body = f'''<header class="hero">
 <section>
   <div class="sec-h"><h2>Rozpočet</h2><span class="hint">sekce Rozpočet, Investice, Bilance</span></div>
   <div class="panel">
-    <p><b>Zdroj:</b> <a href="https://monitor.statnipokladna.gov.cz" {A}>MONITOR Státní pokladny</a> (Ministerstvo financí), výkaz <b>FIN 2-12 M</b> — plnění rozpočtu obce, IČO 00282294. Roční stav k&nbsp;31.&nbsp;12. za uzavřené roky, pro letošní rok poslední zveřejněný měsíc. Souhrny a grafy jsou z API MONITORu (od roku 2010); <b>detail po paragrafech a položkách</b> (2013–2026) z jeho otevřených dat. V detailu jsou vynechané převody mezi vlastními účty obce (příjmová položka 4134, výdajový paragraf 6330) — jinak by se tytéž peníze započítaly dvakrát; součty proto sedí se souhrny na korunu.</p>
+    <p><b>Zdroj:</b> <a href="https://monitor.statnipokladna.gov.cz" {A}>MONITOR Státní pokladny</a> (Ministerstvo financí), výkaz <b>FIN 2-12 M</b> — plnění rozpočtu obce, IČO 00282294. Roční stav k&nbsp;31.&nbsp;12. za uzavřené roky, pro letošní rok poslední zveřejněný měsíc. Souhrny a grafy jsou z API MONITORu (od roku 2010); <b>detail po paragrafech a položkách</b> (2013–2026) z jeho otevřených dat. Převody mezi vlastními účty obce (příjmové položky 4134, 4138 a 4139, výdajový paragraf 6330) se nepočítají — jinak by se tytéž peníze započítaly v příjmech i výdajích dvakrát. Součty proto sedí s oficiálními konsolidovanými souhrny MONITORu na korunu.</p>
     <p><b>Tři varianty čísel</b>:</p>
     <table class="mtab"><tbody>
       <tr><td><b>Schválený rozpočet</b></td><td>plán, který zastupitelstvo schválilo na začátku roku</td></tr>
@@ -55,7 +55,7 @@ body = f'''<header class="hero">
 <section>
   <div class="sec-h"><h2>Srovnání s okolními obcemi</h2></div>
   <div class="panel">
-    <p>Finanční data všech obcí pocházejí ze stejného zdroje (MONITOR, FIN 2-12 M a rozvaha) a stejného výpočtu — čísla jsou plně srovnatelná. Počty obyvatel pro přepočet na hlavu jsou z ČSÚ. Vybrány jsou sousední a blízké obce okresu Brno-venkov; u menší obce umí jedna velká investice „rozkmitat" přepočet na obyvatele — proto grafy ukazují i víceleté průměry.</p>
+    <p>Finanční data všech obcí pocházejí ze stejného zdroje (MONITOR, FIN 2-12 M a rozvaha) a stejného výpočtu — čísla jsou plně srovnatelná. Počty obyvatel pro přepočet na hlavu jsou z ČSÚ. Vybrány jsou sousední a blízké obce okresu Brno-venkov; u menší obce umí jedna velká investice „rozkmitat" přepočet na obyvatele — proto grafy ukazují i víceleté průměry. Převody mezi vlastními účty obcí se nepočítají, takže příjmy a výdaje odpovídají oficiálním souhrnům MONITORu.</p>
     <p><b>Ukazatele finančního zdraví</b> vycházejí z metodiky monitoringu MF ČR (fiskální pravidlo): dlouhodobě záporné saldo, vysoký dluh vůči průměru příjmů (limit 60&nbsp;%) nebo nízká likvidita signalizují riziko. <b>Dluh</b> = úvěry, dluhopisy a návratné výpomoci podle rozvahy k 31. 12. — u úvěru se počítá jen skutečně vyčerpaná část. Podrobná metodika: <a href="https://monitor.statnipokladna.gov.cz/metodika" {A}>monitor.statnipokladna.gov.cz/metodika</a>.</p>
   </div>
 </section>
