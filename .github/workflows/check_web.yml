@@ -1,14 +1,14 @@
 name: Automatická aktualizace portálu (nové zápisy ZO, rozpočet, zakázky)
 
 # Cíl: kontrola zhruba v 7:00 SEČ (v SELČ o hodinu později). GitHub plánované běhy
-# spouští se zpožděním ~4–6 h (měřeno 10/2026), proto je cron posunutý dřív a mimo
+# spouští se zpožděním ~4–7 h (měřeno 10–11/2026: 11/2026 kolem 7 h), proto je cron posunutý dřív a mimo
 # celou hodinu. Při změně uprav i texty v build_aktualizace.py. Lze spustit ručně.
 # Push přes GITHUB_TOKEN nespouští jiné workflow, proto se při změně deploy.yml
 # spouští ručně (workflow_dispatch) — celé nasazení včetně upozornění a dat MCP.
 
 on:
   schedule:
-    - cron: '37 2 * * *'
+    - cron: '37 23 * * *'
   workflow_dispatch:
 
 concurrency:

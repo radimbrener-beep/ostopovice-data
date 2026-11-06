@@ -6039,5 +6039,127 @@
     "text": "Zastupitelstvo obce Ostopovice bere na vědomí Závěrečný účet DSO Šlapanicko za rok 2025 – viz příloha č. 4 tohoto zápisu"
    }
   ]
+ },
+ {
+  "soubor": "file.php?nid=18899&oid=14049908",
+  "url": "https://www.ostopovice.cz/file.php?nid=18899&oid=14049908",
+  "cislo_zasedani": 3,
+  "datum": "2026-09-10",
+  "datum_text": "10. 9. 2026",
+  "rok": 2026,
+  "pocet_bodu": 8,
+  "pritomno": 12,
+  "omluveni": [
+   "J. Šebánek",
+   "I. Paulíková",
+   "J. Ochvat"
+  ],
+  "pozdni_prichod": [],
+  "body": [
+   {
+    "usneseni_id": "1.1 – 3/2026",
+    "kategorie": "schvaluje",
+    "tema": "Jednání a formality",
+    "castka": null,
+    "vydaj": "Bez částky",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice schvaluje za ověřovatele zápisu o průběhu 3. zasedání zastupitelstva Petra Vlacha a Libora Kožika"
+   },
+   {
+    "usneseni_id": "1.2 – 3/2026",
+    "kategorie": "schvaluje",
+    "tema": "Správa obce a úřad",
+    "castka": null,
+    "vydaj": "Bez částky",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice schvaluje doplněný program zasedání zastupitelstva"
+   },
+   {
+    "usneseni_id": "2 – 3/2026",
+    "kategorie": "bere na vědomí",
+    "tema": "Jednání a formality",
+    "castka": null,
+    "vydaj": "Bez částky",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice bere na vědomí usnesení z jednání rady obce ze dne 8. 6., 13. 7., 3. 8., 17. 8., a 31. 8. 2026"
+   },
+   {
+    "usneseni_id": "3 – 3/2026",
+    "kategorie": "bere na vědomí",
+    "tema": "Dotace a finance",
+    "castka": null,
+    "vydaj": "Bez částky",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice bere na vědomí Rozpočtové opatření č. 4/2026 - viz příloha č. 1 tohoto zápisu"
+   },
+   {
+    "usneseni_id": "4 – 3/2026",
+    "kategorie": "schvaluje",
+    "tema": "Dotace a finance",
+    "castka": 20000,
+    "vydaj": "10–50 tis. Kč",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice schvaluje poskytnutí individuální dotace Českému svazu ochránců přírody Morava se sídlem Horní Kounice 6, 67140, IČ:03513904 na seno pro zimní ustájení stáda ovcí a koz, ve výši 20.000,- Kč. Zastupitelstvo obce Ostopovice schvaluje uzavření příslušné smlouvy o poskytnutí individuální dotace a pověřuje starostu jejím podpisem"
+   },
+   {
+    "usneseni_id": "5 – 3/2026",
+    "kategorie": "schvaluje",
+    "tema": "Dotace a finance",
+    "castka": null,
+    "vydaj": "Bez částky",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice schvaluje Rozpočtové opatření č. 5/2026 - viz příloha č. 2 tohoto zápisu"
+   },
+   {
+    "usneseni_id": "6 – 3/2026",
+    "kategorie": "schvaluje",
+    "tema": "Školství",
+    "castka": null,
+    "vydaj": "Bez částky",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice schvaluje převod drobného dlouhodobého hmotného a movitého majetku na Mateřskou školu a Základní školu Ostopovice, okres Brno-venkov, příspěvková organizace, dle přiloženého soupisu – viz příloha č. 3 a 4 tohoto zápisu"
+   },
+   {
+    "usneseni_id": "7 – 3/2026",
+    "kategorie": "schvaluje",
+    "tema": "Životní prostředí a odpady",
+    "castka": null,
+    "vydaj": "Bez částky",
+    "hlasovani": [
+     12,
+     0,
+     0
+    ],
+    "text": "Zastupitelstvo obce Ostopovice schvaluje Darovací smlouvu na zkapacitněný úsek dešťové kanalizace a napojení na stávající uliční stoku v ulici Osvobození mezi obcí Ostopovice a společností V.H. development s.r.o. a pověřuje starostu jejím podpisem"
+   }
+  ]
  }
 ]
