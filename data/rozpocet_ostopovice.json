@@ -2359,36 +2359,36 @@
  },
  "aktualni": {
   "rok": 2026,
-  "obdobi": 2609,
-  "mesic": "září",
+  "obdobi": 2610,
+  "mesic": "říjnu",
   "prijmy": {
    "schv": 106159700,
    "uprav": 106556600,
-   "skut": 67611230
+   "skut": 82066525
   },
   "vydaje": {
    "schv": 94065000,
    "uprav": 94461900,
-   "skut": 62532577
+   "skut": 64766869
   },
   "prijmy_druh": [
    {
     "name": "Daňové příjmy",
     "schv": 41138000,
     "uprav": 41138000,
-    "skut": 31404051
+    "skut": 34214634
    },
    {
     "name": "Nedaňové příjmy",
     "schv": 6030400,
     "uprav": 6395900,
-    "skut": 3679735
+    "skut": 4372312
    },
    {
     "name": "Přijaté transfery",
     "schv": 58991300,
     "uprav": 59022700,
-    "skut": 32527444
+    "skut": 43479580
    }
   ],
   "vydaje_druh": [
@@ -2396,13 +2396,13 @@
     "name": "Běžné výdaje",
     "schv": 34942000,
     "uprav": 36756900,
-    "skut": 29455888
+    "skut": 31515703
    },
    {
     "name": "Kapitálové výdaje",
     "schv": 59123000,
     "uprav": 57705000,
-    "skut": 33076689
+    "skut": 33251166
    }
   ],
   "vydaje_oblast": [
@@ -2410,49 +2410,49 @@
     "name": "Vzdělávání a školské služby",
     "schv": 54710000,
     "uprav": 54734300,
-    "skut": 41418229
+    "skut": 41608654
    },
    {
     "name": "Ochrana životního prostředí",
     "schv": 9528000,
     "uprav": 10528000,
-    "skut": 7074710
+    "skut": 7616912
    },
    {
     "name": "Státní moc, státní správa, územní samospráva a politické strany",
     "schv": 7657000,
     "uprav": 7668700,
-    "skut": 5011529
+    "skut": 5560801
    },
    {
     "name": "Bydlení, komunální služby a územní rozvoj",
     "schv": 7995600,
     "uprav": 8053600,
-    "skut": 2977860
+    "skut": 3048541
    },
    {
     "name": "Kultura, církve a sdělovací prostředky",
     "schv": 3064000,
     "uprav": 3349000,
-    "skut": 2053356
+    "skut": 2552466
    },
    {
     "name": "Doprava",
     "schv": 4550000,
     "uprav": 4175000,
-    "skut": 1334212
+    "skut": 1392330
    },
    {
     "name": "Finanční operace",
     "schv": 1241300,
     "uprav": 1541300,
-    "skut": 1137237
+    "skut": 1307835
    },
    {
     "name": "Spoje",
     "schv": 829000,
     "uprav": 829000,
-    "skut": 563149
+    "skut": 635392
    },
    {
     "name": "Sport a zájmová činnost",
@@ -2464,7 +2464,13 @@
     "name": "Vodní hospodářství",
     "schv": 2800000,
     "uprav": 1757000,
-    "skut": 355849
+    "skut": 357168
+   },
+   {
+    "name": "Bezpečnost a veřejný pořádek",
+    "schv": 250000,
+    "uprav": 250000,
+    "skut": 84750
    },
    {
     "name": "Sociální služby a společné činnosti v sociálním zabezpečení a politice zaměstnanosti",
@@ -2479,10 +2485,10 @@
     "skut": 30000
    },
    {
-    "name": "Bezpečnost a veřejný pořádek",
-    "schv": 250000,
-    "uprav": 250000,
-    "skut": 24425
+    "name": "Zemědělství, lesní hospodářství a rybářství",
+    "schv": 80000,
+    "uprav": 100000,
+    "skut": 20000
    },
    {
     "name": "Ostatní činnosti související se službami pro fyzické osoby",
@@ -2495,12 +2501,6 @@
     "schv": 3100,
     "uprav": 4000,
     "skut": 3888
-   },
-   {
-    "name": "Zemědělství, lesní hospodářství a rybářství",
-    "schv": 80000,
-    "uprav": 100000,
-    "skut": 0
    },
    {
     "name": "Civilní připravenost na krizové stavy",
