@@ -19,6 +19,21 @@
  ],
  "zakazky": [
   {
+   "id": "P26V00007166",
+   "url": "https://www.vhodne-uverejneni.cz/zakazka/svoz-odpadu-z-obce-ostopovice",
+   "nazev": "Svoz odpadu z obce Ostopovice",
+   "druh": "služby",
+   "postup": "přímé zadání",
+   "datum": "2026-12-10",
+   "lhuta": "2026-12-10T16:35",
+   "predpokladana_hodnota": 950000,
+   "nabidky": [],
+   "dodavatel": "",
+   "dodavatel_ico": "",
+   "cena": null,
+   "stav": "zadáno"
+  },
+  {
    "id": "P26V00005994",
    "url": "https://www.vhodne-uverejneni.cz/zakazka/oprava-kanalizace-ul-lipova-ostopovice",
    "nazev": "Oprava kanalizace ul. Lipová, Ostopovice",
