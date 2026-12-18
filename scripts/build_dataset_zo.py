@@ -42,6 +42,7 @@ EXTRA = [
     {"cislo": 2, "rok": 2026, "datum": "2026-06-11", "datum_text": "11. 6. 2026", "oid": "13834950"},
     # z GitHub Actions ho web neukazoval (11/2026), dohledáno z lokálního stažení
     {"cislo": 3, "rok": 2026, "datum": "2026-09-10", "datum_text": "10. 9. 2026", "oid": "14049908"},
+    {"cislo": 0, "rok": 2026, "datum": "2026-11-04", "datum_text": "4. 11. 2026", "oid": "14175405"},
 ]
 
 # scrape s opakováním + sloučení (kvůli nekonzistentnímu webu)
